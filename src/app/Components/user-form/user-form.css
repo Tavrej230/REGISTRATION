@@ -1,0 +1,73 @@
+/* Header Style */
+.title {
+    background-color: #2196f3;
+    color: white;
+    font-family: 'Impact', 'Arial Black', fantasy;
+    font-size: 20px;
+    letter-spacing: 1px;
+    padding: 15px 20px;
+    margin: 0;
+}
+
+.mat-input{
+    width: 50%;
+}
+
+/* Content Area Box Padding */
+.dialog-content {
+    padding: 24px 20px 10px 20px !important;
+}
+
+/* Dono inputs ko ek line me lane aur space dene ke liye */
+.form-row {
+    display: flex;
+    gap: 15px; /* Dono fields ke beech ka gap */
+    width: 100%;
+}
+
+.form-row mat-form-field {
+    flex: 1; /* Dono fields equal width lengi */
+}
+
+/* Buttons Area Style */
+.dialog-actions {
+   
+    padding: 0px 24px 20px 24px !important; 
+    
+    display: flex;
+    justify-content: flex-start; 
+    background-color: #ffffff; 
+    margin: 0;
+}
+
+/* Buttons styling */
+.btn-cancel {
+    font-weight: bold;
+    color: white;
+    justify-content: center;
+    border: 1px solid #e0e0e0 !important;
+    border-radius: 4px;
+    padding: 6px 16px;
+    margin-right: 12px !important; /* Cancel aur Save ke beech ka gap */
+    background-color: #2196f3;
+    cursor: pointer;
+}
+
+/* Save button ki styling */
+.btn-save {
+    font-weight: bold;
+    color: white;
+    justify-content: center;
+    border: 1px solid #e0e0e0 !important;
+    border-radius: 4px;
+    padding: 6px 16px;
+    background-color:red;
+    cursor: pointer;
+}
+
+.btn-cancel:hover, .btn-save:hover {
+    background-color: #f5f5f5;
+}
+.dialog-actions button{
+    flex: 1;
+}

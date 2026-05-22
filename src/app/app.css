@@ -1,0 +1,44 @@
+.example-spacer {
+  flex: 1 1 auto;
+}
+
+mat-toolbar {
+  background: linear-gradient(to right, #ff7eb3) !important;
+  color: black;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+   left: 0;
+  width: 100%;
+}
+.container{
+    width:1200px;
+    margin: auto;
+}
+table{
+    width: 100%;
+}
+table th{
+    background-color: #2196f3;
+    color: white;
+}
+th,td{
+    width: auto;
+}
+
+.action-cell {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  overflow: visible;
+}
+
+.search{
+    width: 100%;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+.mat-elevation-z8 {
+  overflow-x: auto;
+}

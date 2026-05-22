@@ -1,1 +1,11 @@
 /* You can add global styles to this file, and also import other style files */
+@import "@angular/material/prebuilt-themes/indigo-pink.css";
+
+.mdc-snackbar {
+  top: 20px !important;
+  bottom: auto !important;
+}
+
+.cdk-global-overlay-wrapper {
+  align-items: flex-start !important;
+}
